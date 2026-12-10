@@ -2,7 +2,7 @@
 
 SiKlinik merupakan aplikasi berbasis web yang dibuat untuk membantu pengelolaan data pasien, dokter, dan kunjungan klinik. Project ini dibuat untuk memenuhi tugas Mini Project mata kuliah Basis Data Lanjut, Studi Kasus 4.
 
-## Anggita Kelompok
+## Angg0ta Kelompok
 
 **Kelompok 9 – Kelas 2025B**
 
@@ -91,9 +91,3 @@ Sesuaikan pengaturan apabila konfigurasi MySQL pada perangkat berbeda.
 Tanggal acuan untuk kebutuhan demonstrasi menggunakan `2026-11-13`. Pengaturan terdapat pada `config/app.php`.
 
 Untuk menggunakan tanggal aktual dari server, ubah nilai `MODE_DEMO` menjadi `false`.
-
-## Repository
-
-Source code aplikasi dan file pendukung tersedia di repository ini:
-
-https://github.com/FaridAhmadS/siklinik
