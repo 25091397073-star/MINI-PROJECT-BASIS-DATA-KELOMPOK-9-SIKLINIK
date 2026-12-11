@@ -2,7 +2,7 @@
 
 SiKlinik merupakan aplikasi berbasis web yang dibuat untuk membantu pengelolaan data pasien, dokter, dan kunjungan klinik. Project ini dibuat untuk memenuhi tugas Mini Project mata kuliah Basis Data Lanjut, Studi Kasus 4.
 
-## Identitas Kelompok
+## Anggota Kelompok
 
 **Kelompok 9 – Kelas 2025B**
 
